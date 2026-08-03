@@ -34,6 +34,10 @@ This repository contains a cleaned and documented version of the original instal
 
 ---
 
+## Contributors
+[Carlos Rodriguez] (carlosdesigned.com)
+Shruthi Iyer
+
 ## License
 
 MIT License — feel free to use, modify, and share this code. See [LICENSE](LICENSE) for details.
